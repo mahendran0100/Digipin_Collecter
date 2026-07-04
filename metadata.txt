@@ -1,0 +1,18 @@
+[general]
+name=Digipin Collecter
+description=Single and Bulk DigiPin Generator and Decoder
+version=1.2.2
+qgisMinimumVersion=3.0
+author=Mahendran
+email=mahendran0100@gmail.com
+
+about=Generate DigiPin from Latitude and Longitude and decode DigiPin to LatLong.
+
+tracker=https://github.com/mahendran0100/Digipin_Collecter/issues
+repository=https://github.com/mahendran0100/Digipin_Collecter
+homepage=https://github.com/mahendran0100/Digipin_Collecter
+
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
